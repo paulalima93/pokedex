@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pokédex Mobile App</title>
+ç   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="camera-lens"></div>
+            <div class="mini-lights">
+                <div class="light red"></div>
+                <div class="light yellow"></div>
+                <div class="light green"></div>
+            </div>
+            <h1>Pokédex</h1>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar Pokémon por nome..." autocomplete="off">
+        </div>
+    </header>
+
+    <main>
+        <div id="pokemon-list">
+            <div class="loading">Carregando dados da PokéAPI...</div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="pokemon-modal">
+        <div class="modal-content" id="modal-content-area">
+            <div id="modal-loading">Analisando dados...</div>
+            
+            <!-- CONTÊINER STICKY DO BOTÃO -->
+            <div class="sticky-close">
+                <button class="close-btn" id="close-modal">&times;</button>
+            </div>
+
+            <div class="modal-header" id="modal-header">
+                <h2 id="modal-name">Pokemon</h2>
+                <div class="modal-id" id="modal-id">#000</div>
+                <img src="" alt="Pokemon" class="modal-image" id="modal-image">
+            </div>
+
+            <div class="modal-body">
+                <div class="types-container" id="modal-types"></div>
+
+                <div class="info-section">
+                    <div class="measurements">
+                        <div class="measurement-item">
+                            <strong id="modal-weight">0.0 kg</strong>
+                            <span>Peso</span>
+                        </div>
+                        <div class="measurement-item">
+                            <strong id="modal-height">0.0 m</strong>
+                            <span>Altura</span>
+                        </div>
+                    </div>
+
+                    <h3>Estatísticas Base</h3>
+                    <div class="stats-container" id="modal-stats"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
